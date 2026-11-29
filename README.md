@@ -183,10 +183,11 @@ ASCON-AEAD128-Verilog/
 │
 ├── synthesis/
 │   ├── utilization_report/
+|   |── drc_report/
 │   └── timing_report/
 │
 ├── docs/
-│   ├── architecture/
+│   ├
 │   └── project_report.pdf
 │
 └── README.md
